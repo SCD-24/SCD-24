@@ -41,13 +41,12 @@ Building self-hosted AI agent platforms with deterministic safety boundaries, pr
 
 ---
 
-## Data Engineering & Open Source
+## Data Engineering
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | [**crypto-market-data-lake-showcase**](https://github.com/SCD-24/crypto-market-data-lake-showcase) | Modular OHLCV ingestion pipeline with parametrized DAGs and incremental backfills | `Python` · `Apache Airflow` · `PostgreSQL` · `Polars` · `Docker` |
 | [**scd-example**](https://github.com/SCD-24/scd-example) | End-to-end Slowly Changing Dimensions (SCD Type 2) capture API and interactive reporting | `Python` · `FastAPI` · `PostgreSQL` · `React` · `Dash` |
-| [**react-material-formik-wizard**](https://github.com/SCD-24/react-material-formik-wizard) | Published [npm](https://www.npmjs.com/package/react-material-formik-wizard) multi-step form wizard component library | `React` · `Formik` · `Material UI` |
 
 ---
 
